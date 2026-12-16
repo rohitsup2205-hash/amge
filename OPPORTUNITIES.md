@@ -65,3 +65,9 @@ CodeCanyon Date Added in the last month, newest first, first page only. The 181 
 |[automation](https://codecanyon.net/search/automation?date=this-month&sort=date)|12|5|2|
 
 Watch inventory tools. [Posify](https://codecanyon.net/item/posify-pos-and-erp-business-management-system-with-inventory-and-accounting/65746594) showed 31 sales at a current $14. It includes a full POS and ERP suite. A standalone reconciliation utility needs separate evidence. No build or spending. Check seller entry and Indian payout eligibility before selection.
+
+## SaaS and Laravel follow-up
+
+All retrieved pages of the December 16 snapshot for items added in the last month. SaaS showed 97 sales across 33 unique listings, Laravel 94 across 43. Intersection 14 listings and 74 sales. Combined 62 listings, 28 showing sales, 117 units. [Adsgoo](https://codecanyon.net/item/adsgoo-ai-marketing-ads-solution-saas/65955973) and [MagicBook](https://codecanyon.net/item/magicbook-ai-story-novel-children-picture-book-generator-saas-platform/66061883) contributed 40 and 17 units respectively. Remaining 60 listings showed 60 sales combined. [Orvo](https://codecanyon.net/item/orvo-business-integration-data-sync-automation-platform/66186638) showed 2 at a current $24. At a modeled 50% share even before additional deductions this suggests only $24. License counts cannot establish recurring subscription revenue or first-month profit.
+
+Exclude CodeCanyon while [Envato new author intake](https://help.author.envato.com/hc/en-us/articles/53981083605913-Author-applications-are-paused) is paused. No confirmed reopening. Search open channels for paid automation demand first.
