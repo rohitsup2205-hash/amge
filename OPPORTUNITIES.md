@@ -42,3 +42,26 @@ CodeCanyon newest 30 search positions each. Categories overlap and include off-t
 - [whatsapp chat](https://codecanyon.net/search/whatsapp%20chat?sort=date) 23 show sales. 66056362=- 66195007=5 66186638=2 65903508=36 65165808=1 65003158=5 64948803=- 64985422=- 64875668=24 64771055=34 63761506=- 64604491=2 64665655=3 64511905=1 63265500=2 64076177=7 63755235=201 63599831=42 63171992=1 62990133=- 62966580=4 62602989=86 63033390=12 63033412=14 63012794=65 62482915=- 62449592=10 62414832=- 62402925=54 62323991=14
 - [woocommerce export](https://codecanyon.net/search/woocommerce%20export?sort=date) 12 show sales. 66195088=- 66284156=- 66284966=- 66126897=- 66227776=- 65206694=- 66061872=- 66061883=17 65849208=3 66022642=- 65589413=2 65561701=- 62969026=- 65553878=20 65774331=6 65585114=- 65578461=- 65680454=6 65648111=- 65562423=- 65713384=- 65674686=- 65166821=7 65503472=1 65062195=11 65191117=1 65196873=1 64440946=1 65167990=- 65167660=-
 - [wordpress plugin](https://codecanyon.net/search/wordpress%20plugin?sort=date) 15 show sales. 65972686=- 65903508=36 65585114=- 65167781=2 65651382=- 65627040=- 65625146=- 65561501=2 65203210=- 65042576=- 65167990=- 65116950=2 65050471=4 65049999=1 64897708=7 64745595=5 64737050=- 64676896=2 64573029=1 64511905=1 64136543=- 64136323=- 64056153=4 63989809=- 63852107=3 63822688=- 63836417=1 63804778=- 63789498=1 63454161=-
+
+## Revised target and recent sales • 2026-12-16 workspace date
+
+Use $36 net in 30 days ($1.20/day average), replacing $72. Keep the 30% evidence threshold. At $12 net per sale this requires three sales. SKU audits require 125 eligible 1,000-row runs under the REVENUE.md assumptions.
+
+CodeCanyon Date Added in the last month, newest first, first page only. The 181 positions across 12 searches yielded 119 unique listing URLs. 34 showed sales and 15 reached $72 by multiplying current displayed price by displayed sales. This proxy uses the [50% author fee](https://help.author.envato.com/hc/en-us/articles/360000472943-Introduction-to-Earnings) as a first screen. It ignores buyer fees, withholding, discounts, license differences, payout costs and refunds. Listings have different exposure periods and include established sellers. No probability or realized net income inferred.
+
+|Search|Listings|Sales shown|Price times units at least $72|
+|---|---:|---:|---:|
+|[woocommerce](https://codecanyon.net/search/woocommerce?date=this-month&sort=date)|13|4|1|
+|[elementor](https://codecanyon.net/search/elementor?date=this-month&sort=date)|1|0|0|
+|[wordpress](https://codecanyon.net/search/wordpress?date=this-month&sort=date)|7|0|0|
+|[laravel](https://codecanyon.net/search/laravel?date=this-month&sort=date)|30|12|6|
+|[shopify](https://codecanyon.net/search/shopify?date=this-month&sort=date)|2|2|1|
+|[flutter](https://codecanyon.net/search/flutter?date=this-month&sort=date)|30|2|0|
+|[python](https://codecanyon.net/search/python?date=this-month&sort=date)|1|0|0|
+|[inventory](https://codecanyon.net/search/inventory?date=this-month&sort=date)|23|9|4|
+|[invoice](https://codecanyon.net/search/invoice?date=this-month&sort=date)|17|4|1|
+|[pdf](https://codecanyon.net/search/pdf?date=this-month&sort=date)|15|6|2|
+|[saas](https://codecanyon.net/search/saas?date=this-month&sort=date)|30|13|7|
+|[automation](https://codecanyon.net/search/automation?date=this-month&sort=date)|12|5|2|
+
+Watch inventory tools. [Posify](https://codecanyon.net/item/posify-pos-and-erp-business-management-system-with-inventory-and-accounting/65746594) showed 31 sales at a current $14. It includes a full POS and ERP suite. A standalone reconciliation utility needs separate evidence. No build or spending. Check seller entry and Indian payout eligibility before selection.

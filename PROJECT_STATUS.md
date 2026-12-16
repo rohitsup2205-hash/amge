@@ -1,6 +1,6 @@
 # AMGE
 
-SKU launch paused. Only pursue a replacement with evidence supporting at least a 30% chance of reaching $72 net in its first 30 days. See OPPORTUNITIES.md.
+SKU launch paused. Only pursue a replacement with evidence supporting at least a 30% chance of reaching $36 net in its first 30 days. See OPPORTUNITIES.md.
 The pilot is in actor/. The root Worker is an unrelated earlier experiment and remains dormant. Research, ranking, listing, tests and local SDK simulation complete. No launch, live billing, verified demand for this specific product or revenue yet.
 
 Run npm ci and npm test inside actor on Node 24. Build from that directory with docker build -f .actor/Dockerfile . using BuildKit. A local proxy CA can be passed as a BuildKit secret named localca. No credentials needed for local tests.
