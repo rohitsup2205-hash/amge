@@ -1,0 +1,16 @@
+{
+  "name": "amge",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test --test-isolation=none",
+    "build": "wrangler deploy --dry-run --outdir dist",
+    "dev": "wrangler dev --local",
+    "check:apify": "node scripts/apify.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1"
+  }
+}
