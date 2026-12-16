@@ -20,3 +20,6 @@ Clover-Patch-Studio.zip and Relay-09-Studio.zip are separate $6 releases. Keep t
 
 - [Clover Patch](https://tanwoon.itch.io/clover-patch-cozy-garden-ui)
 - [RELAY 09](https://tanwoon.itch.io/relay-09-sci-fi-hud)
+
+## Website templates
+Foldline (architecture) and SpokeDay (bike repair estimates and email requests) passed Chromium checks at 320, 375 and 1440 px and ZIP tests. Trial price $15 each. Private Website-launch.zip in shared workspace.
