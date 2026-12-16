@@ -6,3 +6,5 @@
 
 Review [Apify Store terms](https://docs.apify.com/legal/store-publishing-terms-and-conditions) and Standard Actor Contract before publishing. No India-specific exclusion found there. Sanctions checks, identity verification and account approval still apply.
 
+
+Payhip owner must connect an eligible processor at https://payhip.com/settings/payment-gateways before checkout can work.

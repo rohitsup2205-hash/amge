@@ -13,3 +13,5 @@ Verification complete locally. All 16 repository tests passed, including SDK bud
 Both Studio kits are published. See PRODUCTS.md. Review native analytics and earnings for genuine purchases.
 
 Website launch pending. itch.io returned server problems on Foldline save and dashboard errors. Check drafts first. SpokeDay not submitted. No verified sales or public URLs. Scheduled website run updated to resume.
+
+Payhip listings published. Checkout blocked pending owner gateway connection. Other storefronts remain unverified.

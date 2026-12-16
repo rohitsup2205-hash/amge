@@ -23,3 +23,6 @@ Clover-Patch-Studio.zip and Relay-09-Studio.zip are separate $6 releases. Keep t
 
 ## Website templates
 Foldline (architecture) and SpokeDay (bike repair estimates and email requests) passed Chromium checks at 320, 375 and 1440 px and ZIP tests. Trial price $15 each. Private Website-launch.zip in shared workspace.
+
+## Payhip • AMGE Studio
+[Foldline](https://payhip.com/b/bw1F3) and [SpokeDay](https://payhip.com/b/7sMyq) listed at $15 each. No gateway connected at verification. Reuse these listings.
