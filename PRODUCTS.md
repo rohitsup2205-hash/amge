@@ -13,3 +13,7 @@ At days 7 and 30 after launch review native Insights for organic users, paid-pla
 ## Game interface packs • prepared locally, unpublished
 
 Clover Patch (garden inventory) and Relay 09 (orbital logistics) each have 43 SVG components, 86 transparent PNGs, an atlas and JSON map, sample, instructions and commercial-use terms. Local launch kit includes cover images, control-state sheets and AI disclosure copy. Set $6 each, comparable to the RPG interface example in OPPORTUNITIES.md. No live listing or recognized income. Avoid duplicate releases. Do not upload the combined seller kit as a public download.
+
+## Studio 2.0 release candidates • replace the initial game UI kits
+
+Clover-Patch-Studio.zip and Relay-09-Studio.zip are separate $6 releases. Keep the earlier versions off sale. Each contains 10 screen layouts in three themes, 158 main-palette parts (including 104 Lucide symbols with licenses), 12 motion strips, atlas, SVG and two PNG scales. Chromium test with local response fixtures verified all 60 screen renders and menu-to-HUD navigation. ZIPs passed integrity tests. No engine-specific logic. Use the matching listing materials in Studio-storefronts.zip and disclose AI graphics and code. Seller sign-in pending. Neither published.
