@@ -16,4 +16,7 @@ Clover Patch (garden inventory) and Relay 09 (orbital logistics) each have 43 SV
 
 ## Studio 2.0 release candidates • replace the initial game UI kits
 
-Clover-Patch-Studio.zip and Relay-09-Studio.zip are separate $6 releases. Keep the earlier versions off sale. Each contains 10 screen layouts in three themes, 158 main-palette parts (including 104 Lucide symbols with licenses), 12 motion strips, atlas, SVG and two PNG scales. Chromium test with local response fixtures verified all 60 screen renders and menu-to-HUD navigation. ZIPs passed integrity tests. No engine-specific logic. Use the matching listing materials in Studio-storefronts.zip and disclose AI graphics and code. Seller sign-in pending. Neither published.
+Clover-Patch-Studio.zip and Relay-09-Studio.zip are separate $6 releases. Keep the earlier versions off sale. Each contains 10 screen layouts in three themes, 158 main-palette parts (including 104 Lucide symbols with licenses), 12 motion strips, atlas, SVG and two PNG scales. Chromium test with local response fixtures verified all 60 screen renders and menu-to-HUD navigation. ZIPs passed integrity tests. No engine-specific logic. Use the matching listing materials in Studio-storefronts.zip and disclose AI graphics and code. Both published with graphics and code disclosures, five previews each and verified $6 minimum purchase buttons.
+
+- [Clover Patch](https://tanwoon.itch.io/clover-patch-cozy-garden-ui)
+- [RELAY 09](https://tanwoon.itch.io/relay-09-sci-fi-hud)

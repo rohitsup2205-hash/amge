@@ -8,3 +8,6 @@ Run npm ci and npm test inside actor on Node 24. Build from that directory with 
 Next follow BLOCKERS.md then PRODUCTS.md. Review native analytics only after approval and launch. Record confirmed financial events separately from the assumptions in REVENUE.md.
 
 Verification complete locally. All 16 repository tests passed, including SDK budget simulation. The earlier multi-stage container ran without network under 512 MB and reported two expected conflict records. GitHub main verified at 1306302. Apify account access remains pending.
+
+## itch.io launch
+Both Studio kits are published. See PRODUCTS.md. Review native analytics and earnings for genuine purchases.

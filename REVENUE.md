@@ -9,3 +9,6 @@ Scenario, not forecast. Zero buyers means $0. Two paid 1,000-row audits per day 
 [Apify payouts](https://docs.apify.com/actors/monetize/monthly-payouts) require identity and billing verification. $20 PayPal/Wise minimum, $100 otherwise, balance rolls forward. At $0.35 accrued per audit the minimum takes 58 eligible audits before adjustments. International transfers may lose $10–50. [PayPal India](https://www.paypal.com/in/cshelp/article/how-do-i-receive-payments-through-paypal-help667) supports international receipts with PAN, bank and purpose code. Verify Apify offers the route to this owner before launch. Avoid wire fees.
 
 No developer-funded automation, paid plans, scheduled tests or automatic top-ups. Default spend authorized $0. Daily $0.50 and monthly $4 ceilings require enforceable limits and separate owner authorization for any spend. Apify isolates negative monthly product profit at zero for customer usage. Owner tests can consume credits. Block these if costs cannot be bounded.
+
+## itch.io Studio kits
+Both list at $6 minimum. No verified transactions, earnings, profit or payouts recorded at launch. Checkout and payout eligibility remain untested.
