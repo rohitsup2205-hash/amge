@@ -1,0 +1,12 @@
+{
+  "title": "Audit inventory before importing",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "csv": {"title":"CSV with header","type":"string","editor":"textarea","description":"Paste comma-separated product records, up to 2 MB and 10,000 rows. Remove any unrelated personal data.","prefill":"Variant SKU,Variant Price,Variant Barcode\n001,12,ABC\n001,15,ABC\n002,7,XYZ"},
+    "skuColumn": {"title":"SKU column","type":"string","editor":"textfield","description":"Optional. Defaults to Variant SKU or SKU."},
+    "compareColumns": {"title":"Columns to compare","type":"array","editor":"stringList","description":"Choose up to eight headers. Defaults to recognized price and barcode fields."},
+    "ignoreCase": {"title":"Match SKU without case","type":"boolean","editor":"checkbox","description":"Treat abc and ABC as the same SKU.","default":false}
+  },
+  "required":["csv"]
+}

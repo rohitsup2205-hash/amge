@@ -1,0 +1,7 @@
+# AMGE
+
+The pilot is in actor/. The root Worker is an unrelated earlier experiment and remains dormant. Research, ranking, listing, tests and local SDK simulation complete. No launch, live billing, verified demand for this specific product or revenue yet.
+
+Run npm ci and npm test inside actor on Node 24. Build from that directory with docker build -f .actor/Dockerfile . using BuildKit. A local proxy CA can be passed as a BuildKit secret named localca. No credentials needed for local tests.
+
+Next follow BLOCKERS.md then PRODUCTS.md. Review native analytics only after approval and launch. Record confirmed financial events separately from the assumptions in REVENUE.md.
