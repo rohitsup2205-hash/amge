@@ -41,7 +41,7 @@ test('maximum batch, no silent truncation',()=>{
   assert.throws(()=>audit({csv:csv+'x,6'}))
 })
 test('reject short budgets and misconfigured events before upload',()=>{
-  const perEventPrices={'apify-default-dataset-item':0.0004}
+  const perEventPrices={'apify-default-dataset-item':0.0008}
   const manager={getPricingInfo:()=>({pricingModel:'PAY_PER_EVENT',perEventPrices}),calculateMaxEventChargeCountWithinLimit:()=>10}
   checkBudget(manager,10)
   assert.throws(()=>checkBudget(manager,11),/budget/)
@@ -64,7 +64,7 @@ test('SDK simulation uses one local credit per output row',()=>{
     const log=join(cwd,'run.log'), fd=openSync(log,'w')
     const result=spawnSync(process.execPath,[fileURLToPath(new URL('./main.js',import.meta.url))],{cwd,stdio:['ignore',fd,fd],encoding:'utf8',env:{
       PATH:process.env.PATH,HOME:cwd,ACTOR_MAX_TOTAL_CHARGE_USD:String(limit),APIFY_CHARGED_ACTOR_EVENT_COUNTS:'{}',
-      APIFY_ACTOR_PRICING_INFO:JSON.stringify({pricingModel:'PAY_PER_EVENT',pricingPerEvent:{actorChargeEvents:{'apify-default-dataset-item':{eventPriceUsd:0.0004,eventTitle:'Record'}}}})
+      APIFY_ACTOR_PRICING_INFO:JSON.stringify({pricingModel:'PAY_PER_EVENT',pricingPerEvent:{actorChargeEvents:{'apify-default-dataset-item':{eventPriceUsd:0.0008,eventTitle:'Record'}}}})
     }})
     closeSync(fd)
     const output=readFileSync(log,'utf8')

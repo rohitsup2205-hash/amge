@@ -27,7 +27,7 @@ The compared and conflicts fields contain JSON strings with lowercase header nam
 
 ## Price and limits
 
-Proposed price $0.40 per 1,000 output records, one record per input row including unique and missing rows. A 250-row file costs $0.10 at this rate. Check the Store price and run limit before starting. Insufficient event budget stops the audit before output. Interrupted writes may still incur charges for saved rows.
+Proposed price $0.80 per 1,000 output records, one record per input row including unique and missing rows. A 250-row file costs $0.20 at this rate. Check the Store price and run limit before starting. Insufficient event budget stops the audit before output. Interrupted writes may still incur charges for saved rows.
 
 Use authorized data only. Input and output use Apify storage. The checker sends no inventory data to third-party services and makes no catalog changes. Shared SKUs can be intentional. Review before editing.
 
