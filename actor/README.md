@@ -6,7 +6,7 @@ Check inventory records before importing a catalog. Find repeated SKUs with conf
 
 1. Export a comma-separated CSV. Keep the header and product variant rows. Remove image-only rows and unrelated personal information.
 2. Paste the CSV in the input box. The checker prefers Variant SKU over SKU. To use another key, specify its column name. Select comparison columns for custom headers.
-3. Open the dataset and filter status for conflict or missing. Export JSON or CSV. When opening CSV in a spreadsheet, import SKUs as text to preserve leading zeros.
+3. Open the dataset and filter needsReview for true. Export JSON or CSV. When opening CSV in a spreadsheet, import SKUs as text to preserve leading zeros.
 
 For a scheduled workflow, have your existing export automation submit fresh data to this Actor through Apify's Run Actor API using the following input. Read the returned default dataset after success. Scheduling a saved CSV alone repeats the same check.
 
@@ -25,9 +25,17 @@ Records 1 and 2 both have status conflict, firstRecord 1 and occurrences 2. Thei
 
 The compared and conflicts fields contain JSON strings with lowercase header names. Headers are case insensitive. Values are trimmed and compared as text, so 10 and 10.00 differ, as do blank and populated cells. SKU case folding is optional. Formula-like SKU values receive a protective apostrophe on output. The default comparison uses all present columns named Variant Price, Price, Variant Barcode or Barcode. Pass an empty list to check keys only.
 
+## Find inventory issues
+
+Filter `needsReview` for true to include all repeated or missing SKUs plus unique SKUs with issues. OUTPUT includes the total number of flagged rows in `reviewRows`. The `issues` column is a JSON list of warnings per record. Only selected comparison columns are checked.
+
+- Empty selected values are flagged by column name.
+- Price and Variant Price accept nonnegative numbers such as 0 or 12.50. Currency signs, thousands separators, negative amounts and decimal commas trigger warnings.
+- Barcode and Variant Barcode are checked together across distinct nonempty SKUs. All records sharing the barcode are flagged. Leading zeros matter.
+
 ## Price and limits
 
-Proposed price $0.80 per 1,000 output records, one record per input row including unique and missing rows. A 250-row file costs $0.20 at this rate. Check the Store price and run limit before starting. Insufficient event budget stops the audit before output. Interrupted writes may still incur charges for saved rows.
+Proposed price $0.45 per 1,000 output records, one record per input row including unique and missing rows. A 2,000-row file costs $0.90 at this rate. Check the Store price and run limit before starting. Insufficient event budget stops the audit before output. Interrupted writes may still incur charges for saved rows.
 
 Use authorized data only. Input and output use Apify storage. The checker sends no inventory data to third-party services and makes no catalog changes. Shared SKUs can be intentional. Review before editing.
 

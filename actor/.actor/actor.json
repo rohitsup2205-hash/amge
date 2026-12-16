@@ -2,7 +2,7 @@
   "actorSpecification": 1,
   "name": "sku-conflict-audit",
   "title": "Duplicate SKU Checker for Inventory CSV — Price and Barcode Conflicts",
-  "description": "Find duplicate SKUs, blank identifiers and conflicting prices or barcodes in inventory CSV files. Get every affected record number and compared value without granting store access. Export results to CSV or JSON.",
+  "description": "Find duplicate SKUs, shared barcodes, missing values and invalid or conflicting prices in inventory CSV files. Get every affected record number and compared value without granting store access. Export results to CSV or JSON.",
   "version": "0.1",
   "dockerfile": "./Dockerfile",
   "input": "./input.json",

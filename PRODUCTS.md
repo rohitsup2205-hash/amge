@@ -2,9 +2,9 @@
 
 Apify slug tuneful_addax/sku-conflict-audit. Publish only the actor directory, including hidden .actor files. Customer documentation and sample input are in actor/README.md and actor/.actor/input.json. Use the manifest title and this Store summary.
 
-> Find duplicate SKUs, blank identifiers and conflicting prices or barcodes in product inventory CSV files. Get every affected record number and compared value without granting store access. Export results to CSV or JSON.
+> Find duplicate SKUs, shared barcodes, missing values and invalid or conflicting prices in product inventory CSV files. Get every affected record number and compared value without granting store access. Export results to CSV or JSON.
 
-Use e-commerce and developer tools categories if available. Limited permissions only. Node 24, 512 MB, 60 second timeout, no schedules on owner account. Use one automatic apify-default-dataset-item event, $0.0008 per audited record across plans, no start event or other fees. Include platform usage in the price. Review Store preview and change proposed price wording to verified terms before publishing. Use a fresh default dataset per run.
+Use e-commerce and developer tools categories if available. Limited permissions only. Node 24, 512 MB, 60 second timeout, no schedules on owner account. Use one automatic apify-default-dataset-item event, $0.00045 per audited record across plans, no start event or other fees. Include platform usage in the price. Review Store preview and change proposed price wording to verified terms before publishing. Use a fresh default dataset per run.
 
 Private smoke test only with confirmed no additional spend and bounded usage. Check schema, sample, exact price, insufficient limit, export, charged records, actual CU/storage, access permissions and host status before owner-approved launch. Never generate demand signals via owner tests.
 

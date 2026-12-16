@@ -31,6 +31,7 @@ export function audit({csv, skuColumn, compareColumns, ignoreCase = false} = {})
   const cols = fields.map(index)
   if (new Set([sku,...cols]).size !== cols.length+1) throw Error('Select distinct non-SKU fields')
 
+  const barcodes = new Map()
   const groups = new Map()
   const records = rows.map((row,i) => {
     const value = row[sku].trim()
@@ -44,12 +45,29 @@ export function audit({csv, skuColumn, compareColumns, ignoreCase = false} = {})
     }
     group.count++
     values.forEach((v,j) => group.seen[j].add(v))
-    return {record:i+1, value, values, group}
+    const issues = []
+    const barcodeGroups = []
+    values.forEach((v,j) => {
+      const field = headers[cols[j]]
+      if (!v) issues.push('missing: ' + field)
+      else if (['price','variant price'].includes(field) && !/^[0-9]+(?:[.][0-9]+)?$/.test(v))
+        issues.push('invalid price: ' + field)
+      else if (key && ['barcode','variant barcode'].includes(field)) {
+        if (!barcodes.has(v)) barcodes.set(v,new Set())
+        const owners = barcodes.get(v)
+        owners.add(key)
+        barcodeGroups.push({field,owners})
+      }
+    })
+    return {record:i+1, value, values, group, issues, barcodeGroups}
   })
-  const report = records.map(({record,value,values,group}) => {
+  const report = records.map(({record,value,values,group,issues,barcodeGroups}) => {
+    for (const {field,owners} of barcodeGroups)
+      if (owners.size > 1) issues.push('shared barcode: ' + field)
     const conflicts = cols.filter((_,j) => group.seen[j].size > 1).map(c => headers[c])
     const status = !value ? 'missing' : group.count === 1 ? 'unique' : conflicts.length ? 'conflict' : 'duplicate'
     return {record, sku:safe(value), status, firstRecord:group.first, occurrences:group.count,
+      needsReview:status !== 'unique' || issues.length > 0, issues:JSON.stringify(issues),
       conflicts:JSON.stringify(conflicts), compared:JSON.stringify(Object.fromEntries(cols.map((c,j)=>[headers[c],values[j]])))}
   })
   if (Buffer.byteLength(JSON.stringify(report)) > 6000000) throw Error('Report exceeds 6 MB. Choose fewer columns or shorter headers.')
@@ -60,8 +78,8 @@ export function checkBudget(manager, size) {
   const event = 'apify-default-dataset-item'
   const info = manager.getPricingInfo()
   if (info.pricingModel !== 'PAY_PER_EVENT') return
-  if (!(info.perEventPrices[event] > 0) || Object.keys(info.perEventPrices).some(k => k !== event))
-    throw Error('Expected only dataset item pricing')
+  if (info.perEventPrices[event] !== 0.00045 || Object.keys(info.perEventPrices).some(k => k !== event))
+    throw Error('Expected dataset item pricing of $0.45 per 1,000 rows only')
   if (manager.calculateMaxEventChargeCountWithinLimit(event) < size)
     throw Error('Run budget too small for complete report. Reduce the file size or review your limit.')
 }
