@@ -9,3 +9,7 @@ Use e-commerce and developer tools categories if available. Limited permissions 
 Private smoke test only with confirmed no additional spend and bounded usage. Check schema, sample, exact price, insufficient limit, export, charged records, actual CU/storage, access permissions and host status before owner-approved launch. Never generate demand signals via owner tests.
 
 At days 7 and 30 after launch review native Insights for organic users, paid-plan activity, paid invoices, successful runs, cost per thousand and compensation requests. If impressions but no runs, revise title and sample once. If free use only, examine use cases and pricing. With zero paid activity after 30 days, pause further development. Suspend for unexpected charges or incorrect output. No automatic replica.
+
+## Game interface packs • prepared locally, unpublished
+
+Clover Patch (garden inventory) and Relay 09 (orbital logistics) each have 43 SVG components, 86 transparent PNGs, an atlas and JSON map, sample, instructions and commercial-use terms. Local launch kit includes cover images, control-state sheets and AI disclosure copy. Set $6 each, comparable to the RPG interface example in OPPORTUNITIES.md. No live listing or recognized income. Avoid duplicate releases. Do not upload the combined seller kit as a public download.
