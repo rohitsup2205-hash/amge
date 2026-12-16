@@ -5,3 +5,5 @@ The pilot is in actor/. The root Worker is an unrelated earlier experiment and r
 Run npm ci and npm test inside actor on Node 24. Build from that directory with docker build -f .actor/Dockerfile . using BuildKit. A local proxy CA can be passed as a BuildKit secret named localca. No credentials needed for local tests.
 
 Next follow BLOCKERS.md then PRODUCTS.md. Review native analytics only after approval and launch. Record confirmed financial events separately from the assumptions in REVENUE.md.
+
+Verification complete locally. All 12 repository tests passed, including SDK budget simulation. The final multi-stage container ran without network under 512 MB and reported two expected conflict records. GitHub write authentication and Apify account access remain pending.
